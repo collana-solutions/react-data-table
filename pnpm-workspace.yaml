@@ -4,7 +4,7 @@
 # fails the install when a dependency with a build script is not listed here.
 allowBuilds:
   unrs-resolver: true
-  # sass only uses it for --watch, the build does not need it.
+  # Jest only uses it for --watch, and its script does nothing unless a source build is requested.
   "@parcel/watcher": false
 
 # src/react-table.d.ts augments ColumnMeta in @tanstack/table-core, the module that
