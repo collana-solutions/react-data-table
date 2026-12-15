@@ -4,6 +4,8 @@
 # fails the install when a dependency with a build script is not listed here.
 allowBuilds:
   unrs-resolver: true
+  # Jest only uses it for --watch, and its script does nothing unless a source build is requested.
+  "@parcel/watcher": false
 
 # src/react-table.d.ts augments ColumnMeta in @tanstack/table-core, the module that
 # @tanstack/react-table re-exports. It is not a direct dependency, so pnpm has to hoist it
