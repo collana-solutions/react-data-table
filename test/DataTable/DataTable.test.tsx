@@ -1,7 +1,7 @@
 import { TextDecoder, TextEncoder } from "util";
 
-global.TextEncoder = TextEncoder as unknown as typeof global.TextEncoder;
-global.TextDecoder = TextDecoder as unknown as typeof global.TextDecoder;
+global.TextEncoder = TextEncoder;
+global.TextDecoder = TextDecoder;
 
 import { render, fireEvent } from "@testing-library/react";
 import { renderHook } from "@testing-library/react-hooks/server";
